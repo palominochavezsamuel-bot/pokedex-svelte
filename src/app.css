@@ -1,0 +1,84 @@
+/* Estilos generales de toda la aplicación */
+
+body {
+  margin: 0;
+  background-color: #fef9c3;
+  color: #111827;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Caja central de la página */
+.contenedor {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.titulo {
+  font-size: 2.5rem;
+  text-align: center;
+  margin: 10px 0 0;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #4b5563;
+  margin-top: 4px;
+}
+
+/* Barra de búsqueda */
+.buscador {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.buscador input {
+  padding: 8px 12px;
+  width: 280px;
+  border: 1px solid silver;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Cuadrícula de tarjetas, se adapta al ancho de la pantalla */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Botones de página */
+.paginacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.boton {
+  padding: 6px 14px;
+  border: 1px solid silver;
+  border-radius: 6px;
+  background-color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Botón desactivado */
+.boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.mensaje {
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.error {
+  color: #b91c1c;
+  font-weight: bold;
+}
